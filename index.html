@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="عالم المكونات البرمجية: منصة تعليمية للتعرف على برمجيات الحاسوب ومكوناتها.">
+<meta name="theme-color" content="#1e3a8a"><title>عالم المكونات البرمجية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header" id="home">
+ <nav class="navbar" aria-label="القائمة الرئيسية">
+  <a href="#home" class="logo"><span aria-hidden="true">💻</span> عالم المكونات البرمجية</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+  <ul class="nav-links" id="navLinks">
+   <li><a href="#home" class="active">الرئيسية</a></li><li><a href="#lesson">الشرح التعليمي</a></li><li><a href="#quiz">الاختبار التفاعلي</a></li><li><a href="#contact">تواصل معنا</a></li>
+  </ul>
+ </nav>
+</header>
+<main>
+ <section class="container home-section" aria-labelledby="home-title">
+  <div class="hero">
+   <p class="hero-label">منصة تعليمية مبسطة</p>
+   <h1 id="home-title">مرحباً بك في عالم المكونات البرمجية</h1>
+   <p>اكتشف البرمجيات التي تجعل الحاسوب يعمل، وتعرّف على أنواعها وأمثلتها من خلال شرح تعليمي واختبار تفاعلي.</p>
+   <a class="btn" href="#lesson">ابدأ التعلم الآن</a>
+  </div>
+  <h2 class="section-title">ماذا ستجد في المنصة؟</h2>
+  <div class="grid">
+   <article class="card feature-card"><div class="card-icon">📘</div><h3>الشرح التعليمي</h3><p>تعرف على مفهوم البرمجيات، وبرمجيات النظام، والبرامج التطبيقية، ولغات البرمجة.</p><a class="card-link" href="#lesson">انتقل إلى الشرح ←</a></article>
+   <article class="card feature-card"><div class="card-icon">📝</div><h3>الاختبار التفاعلي</h3><p>اختبر فهمك من خلال عشرة أسئلة، واعرف درجتك والإجابات الصحيحة مع التوضيح.</p><a class="card-link" href="#quiz">ابدأ الاختبار ←</a></article>
+   <article class="card feature-card"><div class="card-icon">💬</div><h3>تواصل معنا</h3><p>اكتب استفسارك أو ملاحظتك حول الدرس أو الاختبار أو استخدام المنصة.</p><a class="card-link" href="#contact">أرسل استفسارك ←</a></article>
+  </div>
+ </section>
+
+ <section class="container lesson-page" id="lesson">
+  <div class="card lesson-intro"><p class="lesson-kicker">الوحدة الأولى · الدرس الأول</p><h1>مقدمة في البرمجيات (Software)</h1><p class="lesson-subtitle">إعداد: قسم معلم حاسوب</p><p>في هذا الدرس سنتعرف على معنى البرمجيات، ودورها في تشغيل الحاسوب، ثم نتعرف على أنواعها وبعض الأمثلة عليها.</p></div>
+  <section class="card lesson-section" aria-labelledby="software-definition">
+   <h2 id="software-definition">1. ما هي البرمجيات (Software)؟</h2>
+   <p>البرمجيات هي المكونات والبرامج المخزنة في جهاز الحاسوب، والمسؤولة عن معالجة البيانات والتحكم في تشغيل المكونات المادية (Hardware) وتنفيذ المهام المختلفة. ولا يستطيع الحاسوب أداء وظائفه المطلوبة دون وجود البرمجيات المناسبة.</p>
+   <div class="lesson-callout"><strong>تذكّر:</strong><p>المكونات المادية (Hardware) هي الأجزاء التي يمكن لمسها، أما البرمجيات (Software) فهي البرامج والتعليمات التي تجعل الحاسوب ينفذ المهام.</p></div>
+   <figure class="lesson-figure"><svg viewBox="0 0 700 260" role="img" aria-labelledby="diagram-title"><title id="diagram-title">العلاقة بين المكونات المادية والبرمجيات</title><rect x="20" y="18" width="660" height="224" rx="18" fill="#eef4ff"/><rect x="55" y="55" width="245" height="145" rx="14" fill="#fff" stroke="#2563eb" stroke-width="3"/><rect x="80" y="75" width="195" height="95" rx="8" fill="#dbeafe"/><rect x="145" y="177" width="65" height="9" rx="4" fill="#2563eb"/><text x="177" y="118" text-anchor="middle" font-size="22" fill="#1e3a8a" font-weight="bold">الحاسوب</text><text x="177" y="145" text-anchor="middle" font-size="15" fill="#1e40af">Computer</text><path d="M320 125 H375 M365 115 L377 125 L365 135" stroke="#64748b" stroke-width="3" fill="none"/><rect x="395" y="45" width="245" height="72" rx="12" fill="#d1fae5" stroke="#059669" stroke-width="2"/><text x="517" y="75" text-anchor="middle" font-size="20" fill="#065f46" font-weight="bold">المكونات المادية</text><text x="517" y="98" text-anchor="middle" font-size="15" fill="#065f46">Hardware</text><rect x="395" y="135" width="245" height="72" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="517" y="165" text-anchor="middle" font-size="20" fill="#1e3a8a" font-weight="bold">البرمجيات</text><text x="517" y="188" text-anchor="middle" font-size="15" fill="#1e3a8a">Software</text></svg><figcaption>رسم مبسط يوضح أن الحاسوب يعتمد على المكونات المادية والبرمجيات معاً.</figcaption></figure>
+  </section>
+  <section class="card lesson-section" aria-labelledby="software-types">
+   <h2 id="software-types">2. تصنيف البرمجيات (أنواع البرمجيات)</h2><p>يمكن تقسيم البرمجيات الواردة في هذا الدرس إلى نوعين رئيسيين:</p>
+   <div class="type-grid"><article class="type-card"><div class="type-icon">⚙️</div><h3>برمجيات نظام الحاسوب</h3><p>برامج أساسية تساعد على تشغيل نظام الحاسوب وتنفيذ مهامه.</p></article><article class="type-card"><div class="type-icon">🧩</div><h3>البرامج التطبيقية</h3><p>برامج يستخدمها المستفيد لإنجاز أعمال ومهام محددة.</p></article></div>
+   <hr class="lesson-divider">
+   <h3>أولاً: برمجيات نظام الحاسوب (Computer System Software)</h3><p>هي البرامج الأساسية الخاصة بتشغيل نظام الحاسوب وتنفيذ مهامه، ومن أمثلتها نظام التشغيل ولغات البرمجة.</p>
+   <h3>أ. نظام التشغيل (Operating System)</h3><p>هو مجموعة من البرامج المتكاملة التي تعمل على تشغيل الحاسوب، والتحكم في تنفيذ المهام ومراقبتها.</p><p><strong>من أمثلة أنظمة التشغيل:</strong></p><ul><li>OS/2</li><li>Macintosh Operating System</li><li>Unix</li><li>DOS</li><li>Windows</li></ul>
+   <hr class="lesson-divider">
+   <h3>ب. لغات البرمجة (Programming Languages)</h3><p>هي مجموعة من التعليمات والأوامر والقواعد المستخدمة لكتابة البرامج الحاسوبية.</p>
+   <h4>1. لغات البرمجة الدنيا (Low Level Languages)</h4><p>من أمثلتها لغة التجميع (Assembly).</p>
+   <h4>2. لغات البرمجة العليا (High Level Languages)</h4><p>من أمثلتها:</p><ul><li>باسكال (Pascal)</li><li>بايثون (Python)</li><li>سي (C) و ++C</li><li>فيجوال بيسك (Visual Basic)</li></ul>
+   <figure class="lesson-figure"><img class="lesson-image" src="images/programming-languages.png" alt="إنفوجرافيك يوضح تصنيف لغات البرمجة إلى لغات منخفضة المستوى وعالية المستوى مع أمثلة" loading="lazy"><figcaption>تصنيف لغات البرمجة: مقارنة بين اللغات منخفضة المستوى واللغات عالية المستوى.</figcaption></figure>
+  </section>
+  <section class="card lesson-section" aria-labelledby="application-software"><h2 id="application-software">ثانياً: البرامج التطبيقية (Application Software)</h2><p>هي البرامج التي تساعد المستخدم على تنفيذ أعمال ومهام محددة. ومن أمثلتها:</p><ul><li>البرامج التعليمية.</li><li>برامج معالجة النصوص مثل Word.</li><li>برامج الجداول الإلكترونية مثل Excel.</li><li>برامج الاتصالات.</li></ul></section>
+  <div class="lesson-actions"><a href="#quiz" class="btn">انتقل إلى الاختبار التفاعلي ←</a><a href="#home" class="btn btn-light">العودة إلى الصفحة الرئيسية</a></div>
+ </section>
+
+ <section class="container quiz-page" id="quiz">
+  <section class="card quiz-heading"><span class="quiz-tag">الوحدة الأولى · الدرس الأول</span><h1>اختبر معلوماتك في درس البرمجيات</h1><p>أجب عن الأسئلة العشرة الآتية، واختر إجابة واحدة لكل سؤال، ثم اضغط على زر «إنهاء الاختبار» لمعرفة نتيجتك.</p><p><strong>درجة الاختبار: 10 درجات، درجة واحدة لكل سؤال.</strong></p></section>
+  <section class="card quiz-progress-card" aria-label="تقدم الإجابة"><div class="progress-top"><span id="answeredCount">تمت الإجابة عن 0 من 10</span><span id="progressPercent">0%</span></div><div class="progress-track" id="progressBar" role="progressbar" aria-label="نسبة الإجابة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-fill" id="progressFill"></div></div></section>
+  <form id="quizForm">
+   <div id="questions"></div>
+   <div class="quiz-actions"><button type="button" class="btn" id="submitQuiz">إنهاء الاختبار وتصحيح الإجابات</button><button type="button" class="quiz-secondary" id="resetQuiz">إعادة المحاولة</button></div>
+  </form>
+  <section id="result-box" class="result-box" aria-live="polite" aria-atomic="true"></section>
+ </section>
+
+ <section class="container contact-page" id="contact">
+  <section class="card contact-intro"><div class="contact-icon" aria-hidden="true">💬</div><h1>تواصل معنا</h1><p>هل لديك سؤال حول الدرس أو الاختبار؟ يمكنك كتابة استفسارك أو ملاحظتك في النموذج التالي.</p></section>
+  <section class="card contact-form-card" aria-labelledby="contact-form-title"><h2 id="contact-form-title">نموذج إرسال الاستفسار</h2><p class="required-note">الحقول التي تحمل علامة (*) مطلوبة.</p><div class="contact-hint">يرجى اختيار موضوع الرسالة وكتابة السؤال بوضوح حتى يسهل فهم استفسارك.</div>
+   <form class="contact-form" id="contactForm">
+    <div class="form-group"><label for="name">الاسم الكامل <span aria-hidden="true">*</span></label><input type="text" id="name" name="name" required minlength="2" maxlength="80" autocomplete="name" placeholder="أدخل اسمك الكامل"></div>
+    <div class="form-group"><label for="email">البريد الإلكتروني <span aria-hidden="true">*</span></label><input type="email" id="email" name="email" required maxlength="120" autocomplete="email" placeholder="name@example.com"></div>
+    <div class="form-group"><label for="subject">موضوع الاستفسار <span aria-hidden="true">*</span></label><select id="subject" name="subject" required><option value="">-- اختر الموضوع --</option><option value="lesson1">سؤال عن الدرس الأول</option><option value="quiz">استفسار عن الاختبار</option><option value="technical">مشكلة تقنية في المنصة</option><option value="suggestion">اقتراح أو ملاحظة</option><option value="other">موضوع آخر</option></select></div>
+    <div class="form-group"><label for="message">الرسالة <span aria-hidden="true">*</span></label><textarea id="message" name="message" required minlength="5" maxlength="1000" placeholder="اكتب استفسارك أو ملاحظتك هنا بوضوح..."></textarea></div>
+    <button type="submit" class="btn contact-submit">إرسال الرسالة</button><p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+   </form>
+  </section>
+ </section>
+</main>
+<footer class="footer"><p><strong>عالم المكونات البرمجية</strong></p><p>منصة تعليمية للتعرّف على برمجيات الحاسوب ومكوناتها.</p><p class="copyright">© 2026 عالم المكونات البرمجية - جميع الحقوق محفوظة.</p></footer>
+<button class="ai-chat-btn" id="chatToggle" type="button" aria-controls="aiChatWindow" aria-expanded="false">🤖 المساعد الذكي</button>
+<div class="ai-chat-window" id="aiChatWindow" aria-label="مساعد البرمجيات الذكي"><div class="chat-header"><span>🤖 مساعد البرمجيات الذكي</span><button type="button" id="chatClose" aria-label="إغلاق نافذة المساعد">✖</button></div><div class="chat-body" id="chatBody" aria-live="polite"><div class="msg bot-msg">أهلاً بك! أنا مساعدك الذكي، كيف يمكنني مساعدتك في فهم درس البرمجيات اليوم؟</div></div><div class="chat-footer"><input type="text" id="userInput" placeholder="اكتب سؤالك هنا..." aria-label="اكتب سؤالك للمساعد"><button type="button" id="sendMessage">إرسال</button></div></div>
+<script src="script.js"></script>
+</body></html>
